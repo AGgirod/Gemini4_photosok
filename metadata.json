@@ -1,0 +1,6 @@
+{
+  "name": "استودیو رنگ و نور سینمایی",
+  "description": "درجه‌بندی رنگ و نور سینمایی با حفظ کامل جزئیات تصویر و تمرکز بر سوژه‌های مرکزی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
